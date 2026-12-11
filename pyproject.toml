@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "monolith-tokengraph"
+version = "0.1.0"
+description = "TokenGraph — multilingual graph-based subword tokenizer (composition graph + min-token DP)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hardik" }]
+dependencies = [
+  "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+baselines = ["tokenizers>=0.15.0"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
