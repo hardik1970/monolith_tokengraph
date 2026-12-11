@@ -1,22 +1,26 @@
 # monolith_tokengraph
 
-Personal GitHub home for **TokenGraph** — a multilingual graph-based subword tokenizer.
+**TokenGraph** — multilingual graph-based subword tokenizer for Indic text (`en`, `hi`, `mr`, `ta`, `te`, `kn`).
+
+Build a shared character/composition graph, then segment with **min-token dynamic programming** instead of BPE merge replay.
+
+## Package
+
+Installable code lives under `src/tokengraph/`:
+
+- `TokenGraph` / `TokenNode` / `TokenEdge` — graph container
+- `CharacterTokenizer` — NFC character inventory (v0.1)
+- `GraphTokenizer` + `dp_segment` — min-token DP encode
+- `build_composition_graph` / multilingual MG scoring
+- Metrics helpers (fertility, MBA, information)
+
+```bash
+pip install -e .
+```
 
 ## Status
 
-Repository scaffold. Package and training code land in following commits.
-
-## Layout
-
-```text
-src/tokengraph/   # package (coming next)
-scripts/
-tests/
-docs/
-configs/
-data/fixtures/
-artifacts/
-```
+Core package landed. Train CLI, configs, and docs come next.
 
 ## License
 
