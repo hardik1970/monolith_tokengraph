@@ -1,0 +1,11 @@
+# TokenGraph train defaults — param variants share this repo
+languages: [en, hi, mr, ta, te, kn]
+unicode_form: NFC
+score_mode: mg  # mg | freq
+min_freq: 5
+max_len: 12
+budgets: [8192, 16384]
+paths:
+  corpus_dir: data/corpus
+  graph_v01: artifacts/v0.1/token_graph.json
+  out_root: artifacts/v1.0
